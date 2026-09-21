@@ -1,0 +1,7 @@
+{
+  "name": "Smart EV Energy Orchestrator",
+  "description": "Intelligent EV charging platform that dynamically balances vehicle urgency, building demand, solar generation, and electrical transformer safety in real time using Least Laxity First power allocation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
