@@ -9,7 +9,7 @@ requests==2.27.1
 channels==3.0.5
 daphne==3.0.2
 websockets==10.1
-ocpp==0.8.4
+ocpp==0.8.3
 python-dotenv==0.19.2
 psycopg2-binary==2.9.3
 pytest==7.0.1
