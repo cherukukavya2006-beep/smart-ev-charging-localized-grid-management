@@ -11,7 +11,7 @@ daphne==3.0.2
 websockets==10.1
 ocpp==0.8.3
 python-dotenv==0.19.2
-psycopg2-binary==2.9.3
+psycopg2-binary==2.9.13
 pytest==7.0.1
 pytest-django==4.5.2
 google-generativeai==0.3.2
