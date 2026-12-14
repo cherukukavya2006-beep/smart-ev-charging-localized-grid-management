@@ -1,4 +1,7 @@
 # Smart EV Energy Orchestrator
+# Smart EV Charging Localized Grid Management
+
+🚀 **Live Demo:** https://your-project.vercel.app
 
 > **Complete Dynamic Website + AI Energy Management Platform**
 > Dynamically manages limited transformer electrical capacity among multiple EV charging points using the **Least Laxity First (LLF)** algorithm, real-time building load monitoring, Open-Meteo solar generation forecasting, and an AI Energy Assistant.
